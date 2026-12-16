@@ -195,6 +195,7 @@ onMounted(() => {
         // updates time in seconds now
         time += engine.getDeltaTime() / 1000.0;
         data.materials.ripple.setFloat('time', time);
+        data.materials.custom.setFloat('time', time);
 
         if (data.filter !== rect.material.name) {
             rect.material = data.materials[data.filter];
